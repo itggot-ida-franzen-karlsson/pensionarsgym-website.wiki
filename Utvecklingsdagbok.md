@@ -1,3 +1,12 @@
+# 2018-02-02
+## Vad har du lärt dig?
+* Tagit fram en logga samt lämnat in stilguide och testfilmen. 
+* Påbörjat själva sidan och börjat sätta upp ett grid.
+## Vad har du lärt dig/ vad har varit svårt
+* Att komma ihåg allt för hur man bygger upp en sida. 
+## Vad ska du göra nästa gång? 
+* Fortsätta med sidan.
+
 # 2018-01-26
 ## Vad har jag gjort idag?
 * Jobbat på stilguiden
