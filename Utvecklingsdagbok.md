@@ -1,11 +1,24 @@
+# 2018-02-09
+## Vad har du gjort idag?
+* Lagt in loggan, fixat om mitt grid, lagt in olika fonter och färger.
+## Vad har du lärt dig/ vad har varit svårt
+* Att css gör lite som det vill (för det mesta)...
+* Att lita mer på min intuition. 
+## Vad ska du göra nästa gång? 
+* Lägga in fler bilder och fixa menyn.
+
+***
+
 # 2018-02-02
-## Vad har du lärt dig?
+## Vad har du gjort idag?
 * Tagit fram en logga samt lämnat in stilguide och testfilmen. 
 * Påbörjat själva sidan och börjat sätta upp ett grid.
 ## Vad har du lärt dig/ vad har varit svårt
 * Att komma ihåg allt för hur man bygger upp en sida. 
 ## Vad ska du göra nästa gång? 
 * Fortsätta med sidan.
+
+***
 
 # 2018-01-26
 ## Vad har jag gjort idag?
@@ -14,6 +27,8 @@
 Det svåraste med stilguiden är i princip bara att bestämma sig hur man vill ha saker och vad för färger man ska ha vart.
 ## Vad ska du göra nästa gång?
 Göra klart stilguiden och börja koda.
+
+***
 
 # 2018-01-19
 ## Vad har jag gjort idag?
