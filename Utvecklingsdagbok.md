@@ -4,6 +4,8 @@
 ## Vad har du lärt dig/ vad har varit svårt
 * Har fixat lite med javascript och det var rätt svårt då det är ganska främmande.
 
+***
+
 # 2018-02-09
 ## Vad har du gjort idag?
 * Lagt in loggan, fixat om mitt grid, lagt in olika fonter och färger.
