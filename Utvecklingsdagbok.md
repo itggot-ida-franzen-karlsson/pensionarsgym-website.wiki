@@ -1,3 +1,13 @@
+# 2018-03-16
+## Vad har du gjort idag?
+* Lagt till stasis och sass i mitt projekt
+## Vad har du lärt dig/ vad har varit svårt?
+* Inget har varit särskiljt svårt, jag har mest flyttat och tagit bort kod samt lagt till lite nya filer.
+## Vad ska du göra nästa gång? 
+* Fixa till med min css så att den är generell för alla sidor och funkar på alla sidor. Detta är lite utav ett problem jag får ta itu med nästa gång men det löser sig nog.
+
+***
+
 # 2018-03-02
 ## Vad har du gjort idag?
 * Fixat menyknappen och lagt en fade på bakgrunden.
